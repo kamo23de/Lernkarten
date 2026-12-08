@@ -22,7 +22,7 @@ Danach <http://localhost:8000> öffnen.
 
 ## Veröffentlichen mit GitHub Pages
 
-Im Repository unter *Settings → Pages* als Quelle *Deploy from a branch*, Branch `main`, Ordner `/ (root)` wählen. Jeder Push veröffentlicht den aktuellen Stand. Jede andere statische Ablage (Hochschul-Webserver, Lernplattform) funktioniert genauso.
+Der Workflow `.github/workflows/pages.yml` veröffentlicht bei jedem Push auf `main` die Anwendung. Dazu einmalig im Repository unter *Settings → Pages* als Quelle *GitHub Actions* wählen. Jede andere statische Ablage (Hochschul-Webserver, Lernplattform) funktioniert genauso.
 
 ## Kartensätze bereitstellen (Lehrende)
 
