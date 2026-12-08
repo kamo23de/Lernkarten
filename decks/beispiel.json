@@ -1,0 +1,77 @@
+{
+  "format": "lernkarten/1",
+  "id": "beispiel",
+  "titel": "Beispiel: So funktionieren die Lernkarten",
+  "beschreibung": "Kurze Einführung und Muster für Formeln, Code, Tabellen, Bilder und Diagramme.",
+  "autor": "",
+  "karten": [
+    {
+      "id": "b-01",
+      "kapitel": "Erste Schritte",
+      "thema": "Lernen",
+      "frage": "Wie läuft eine Lernsitzung ab?",
+      "antwort": "1. Frage lesen und die Antwort **im Kopf oder laut** formulieren.\n2. Antwort aufdecken (Leertaste).\n3. Ehrlich bewerten: *Nochmal*, *Schwer*, *Gut* oder *Leicht* (Tasten 1–4).\n\nAus der Bewertung ergibt sich, wann die Karte wieder vorgelegt wird.",
+      "tags": []
+    },
+    {
+      "id": "b-02",
+      "kapitel": "Erste Schritte",
+      "thema": "Lernen",
+      "frage": "Warum werden Karten in wachsenden Abständen wiederholt?",
+      "antwort": "Ohne Wiederholung fällt das Behalten rasch ab. Jede erfolgreiche Wiederholung kurz vor dem Vergessen flacht die Kurve ab, deshalb dürfen die Abstände wachsen (*Spaced Repetition*).\n\n![Vergessenskurve mit und ohne Wiederholung](bilder/vergessenskurve.svg)",
+      "tags": []
+    },
+    {
+      "id": "b-03",
+      "kapitel": "Erste Schritte",
+      "thema": "Lernen",
+      "frage": "Was bedeuten die vier Bewertungen?",
+      "antwort": "| Bewertung | Bedeutung | Wirkung |\n|---|---|---|\n| Nochmal | nicht gewusst | kommt in dieser Sitzung wieder |\n| Schwer | mit Mühe gewusst | Abstand wächst nur wenig |\n| Gut | gewusst | Abstand wächst normal |\n| Leicht | sofort gewusst | Abstand wächst stark |",
+      "tags": []
+    },
+    {
+      "id": "b-04",
+      "kapitel": "Erste Schritte",
+      "thema": "Eigene Karten",
+      "frage": "Wie komme ich zu eigenen Karten?",
+      "antwort": "- **Neuer Kartensatz** anlegen und Karten im Editor schreiben, oder\n- einen vorgegebenen Satz über *Mehr → Kopieren und bearbeiten* übernehmen, oder\n- eine Datei **importieren** (JSON, CSV/TSV, LaTeX `flashcards`).\n\nEigene Sätze lassen sich als Datei exportieren und weitergeben.",
+      "tags": []
+    },
+    {
+      "id": "b-05",
+      "kapitel": "Erste Schritte",
+      "thema": "Eigene Karten",
+      "frage": "Wo liegen meine Karten und mein Lernstand?",
+      "antwort": "Ausschließlich **in diesem Browser auf diesem Gerät**. Es gibt kein Konto und keinen Server.\n\nUnter *Einstellungen* lässt sich eine Sicherungsdatei herunterladen und auf einem anderen Gerät einspielen.",
+      "tags": []
+    },
+    {
+      "id": "b-06",
+      "kapitel": "Was Karten können",
+      "thema": "Formeln",
+      "tags": [
+        "Mathematik"
+      ],
+      "frage": "Wie lautet die Lösungsformel für $ax^2 + bx + c = 0$ mit $a \\neq 0$?",
+      "antwort": "$$x_{1,2} = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$$\n\nDie Diskriminante $D = b^2 - 4ac$ entscheidet über die Anzahl reeller Lösungen."
+    },
+    {
+      "id": "b-07",
+      "kapitel": "Was Karten können",
+      "thema": "Code",
+      "tags": [
+        "Programmieren"
+      ],
+      "frage": "Was gibt dieses Programm aus?\n\n```python\ndef f(n):\n    return 1 if n <= 1 else n * f(n - 1)\n\nprint(f(5))\n```",
+      "antwort": "`120`, denn `f` berechnet rekursiv die Fakultät: $5! = 5 \\cdot 4 \\cdot 3 \\cdot 2 \\cdot 1$."
+    },
+    {
+      "id": "b-08",
+      "kapitel": "Was Karten können",
+      "thema": "Diagramme",
+      "frage": "Welche Phasen durchläuft eine Karte in dieser Anwendung?",
+      "antwort": "```mermaid\nflowchart LR\n  N[Neu] --> L[Lernphase]\n  L -->|Gut / Leicht| W[Wiederholung]\n  W -->|Gut| W\n  W -->|Nochmal| L\n```\n\nDiagramme werden als Text in einem `mermaid`-Codeblock notiert.",
+      "tags": []
+    }
+  ]
+}
